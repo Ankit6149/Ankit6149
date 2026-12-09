@@ -17,6 +17,17 @@
 
 ---
 
+## Selected projects
+
+A few public engineering projects, with clear entry points into the code and demos:
+
+| Project | What it does | Start here |
+| --- | --- | --- |
+| [Second Source](https://github.com/Ankit6149/second-source) | Reconstruct and verify the behavior of an authorized local HTTP API; includes a no-key demo and MCP integration. | [Quickstart](https://github.com/Ankit6149/second-source#quickstart) |
+| [Hardware Studio](https://github.com/Ankit6149/hardware-studio) | Import hardware design files, freeze revisions, and track build and test evidence. Experimental local-first workspace. | [Browser workspace](https://hardware-studio.vercel.app/studio) |
+| [SignalFlow Studio](https://github.com/Ankit6149/SignalFlow-Studio) | Review-first content preparation from real work, with evidence-backed drafts and explicit approval. In development. | [Repository](https://github.com/Ankit6149/SignalFlow-Studio) |
+| [Research Paper Tracker](https://github.com/Ankit6149/Research-paper-tracker) | Full-stack research reading tracker using React, Express and PostgreSQL. | [Repository](https://github.com/Ankit6149/Research-paper-tracker) |
+
 ## A little about me
 
 Some engineers begin with code. I began with **signals, control systems, and the question of how complex things behave**.
